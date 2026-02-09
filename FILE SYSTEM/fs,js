@@ -1,0 +1,10 @@
+//16-1-26  "FILE SYSTEM":-
+
+const fs= require("fs");
+const fh=fs.openSync("search","r+");// keep the file in file handler or file descripter...
+//console.log(fh); // it give the id of file handler....
+//write:-
+fs.writeFileSync(fh,"we are lonly");
+fs.closeSync(fh);
+//Read file:-r+ use
+console.log(fs.readFileSync("search","utf-8"));
